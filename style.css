@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+
+body{
+    background: linear-gradient(to right, #9cb3fe, #e2e2e2);
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    
+}
+/* .col{
+    padding: 1rem;
+    background-color: rgb(0, 200, 255);
+    border: 2px solid #fff;
+    color: #fff;
+}  */
+.navbar{
+    background: linear-gradient(135deg, #10B981 90%, #3730A3 30%, #4F46E5 10%);
+    margin-bottom: 200px;
+}
+.tab-panel{
+    display: none;
+}
+.nav-link:hover{
+    border: 2px solid white;
+}
+.nav-link:after{
+    border: 2px solid white;
+}
+/* p{
+    color: black;
+} */
+h2{
+    color: #5d5ded; 
+    text-align: center;
+}
+mark{
+    border-radius: 10px;
+    margin: 20px;
+    background:linear-gradient(135deg, #a4f180 0%, #76f9a8 60%, #10B981 100%);
+}
+span{
+    font-size: large;
+    font-weight: 500;
+    
+}

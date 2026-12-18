@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+        <link href="account_page.css" rel="stylesheet">
+    </head>
+    <body>
+        <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+        <div class="container">
+            <div class="form-field login justify-content-center align-items-center">
+                <legend>Login: <br> Don't have an account? <a href="account_creation.html">Create one</a></legend>
+                <label class="form-label lbl"> Username </label>
+                <input type="text" class="form-control w-auto" id="LoginUsername" placeholder="e.g. John Doe">
+                <br></br>
+                <label class="form-label lbl"> Password </label>
+                <input type="password" class="form-control w-auto" id="LoginPassword" placeholder="Password">
+                <br> 
+                <button class="btn" onclick="checkLogin()">Login</button>
+                <br>
+            </div>
+        </div>
+        <script src="accounts.js"></script>
+
+    </body>
+</html>
