@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <title>LibNest-CreateAccount</title>
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
         <link href="account_page.css" rel="stylesheet">
+        <link rel="icon" href="book-half.svg" type="image/svg+xml">
     </head>
     <body>
         <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
@@ -16,13 +18,15 @@
                 <input type="password" class="form-control w-auto" id="NewUserPassword" placeholder="Password">
                 <br>
                  <label class='form-label lbl' for="user-selection">Choose type of Account</label>
-  <select class="form-control" id="inputGroupSelect01">
+  <select class="form-control" id="user-selection">
     <option selected>Select Below</option>
     <option value="1">Student</option>
     <option value="2">Teacher</option>
      </select>
-                <br> 
-                <button class="btn" onclick="CreateAccount()">Create</button>
+<br>
+     <p style="color:black">Already Have and Account?<a href="index.html">Login</a></p>
+                 
+                <button class="btn-solid theme-accent" onclick="CreateAccount()">Create</button>
                 <br>
             </div>
         </div>

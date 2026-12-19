@@ -5,7 +5,6 @@ body{
     font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     
 }
-
 /* .col{
     padding: 1rem;
     background-color: rgb(0, 200, 255);
@@ -13,8 +12,9 @@ body{
     color: #fff;
 }  */
 .navbar{
-    background: linear-gradient(135deg, #10B981 90%, #3730A3 30%, #4F46E5 10%);
-    margin-bottom: 200px;
+  
+    background: linear-gradient(135deg, #10B981 0%, #10B981 70%,#4F46E5 100%);
+    margin-bottom: 24px;
 }
 .tab-panel{
     display: none;
@@ -37,13 +37,122 @@ mark{
     margin: 20px;
     background:linear-gradient(135deg, #a4f180 0%, #76f9a8 60%, #10B981 100%);
 }
-span{
-    font-size: large;
-    font-weight: 500;
+.brand-logo-text span{
+    text-spacing: -0.2rem;
+   color: #4F46E5;
     
 }
-.card {
-    margin-bottom: 20px;
+.brand-logo-icon{
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg,rgb(20, 176, 244) 0%, #f1f163 100%);
+    color: #FFFFFF;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    box-shadow: 0 4px 10px rgba(79, 70, 229, 0.2);
+    transition: transform 0.25s ease-in-out;
+}
+.navbar-brand{
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-weight: 700;
+    font-size: 1.45rem;
+    color:#0F172A;
+    letter-spacing: -0.02em;
+    flex-shrink: 0;
+}
+.active{
+    font-weight: 700;
+}
+.brand-logo:hover .brand-logo-icon {
+  transform: rotate(-8deg) scale(1.05);
+}
+
+
+.promo-hero-section {
+  max-width: 1360px;
+  margin: 1.5rem auto 0;
+  padding: 0 1.5rem;
+}
+
+.promo-hero-banner {
+  background: linear-gradient(135deg, #4F46E5 0%, #3730A3 60%, #10B981 100%);
+  border-radius: 50px;
+  padding: 3rem 3.5rem;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.promo-hero-banner::after {
+  content: '';
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  background: radial-gradient(circle, rgba(255,255,255,0.15) 0%, rgba(255,255,255,0) 70%);
+  top: -100px;
+  right: 15%;
+  pointer-events: none;
+}
+
+.promo-content {
+  max-width: 580px;
+  z-index: 2;
+}
+
+
+
+.promo-title {
+  font-size: 2.35rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 0.85rem;
+  letter-spacing: -0.02em;
+}
+
+.promo-desc {
+  font-size: 1rem;
+  opacity: 0.9;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+
+
+
+
+
+.promo-hero-img-wrap {
+  position: relative;
+  z-index: 2;
+  max-width: 260px;
+}
+
+.promo-hero-img-wrap img {
+  border-radius: var(10px);
+ 
+ 
+  transform: rotate(3deg);
+  transition: transform 0.25s ease-in-out;
+}
+
+.promo-hero-banner:hover .promo-hero-img-wrap img {
+  transform: rotate(0deg) scale(1.03);
+}
+
+.row button{
+    width: 100%;
+}
+.table-hover > tbody > tr:hover > * {
+  background-color: #f0f8f4;
 }
 
 .synopsis {
@@ -56,7 +165,12 @@ span{
 .synopsis.expanded {
     display: block;
 }
-
-.borrow-btn {
-    margin-top: auto;
+/* .book-report-card .table > :not(caption) > * > * {
+  padding: 1rem;
+  border-bottom-color: #e7edf2;
 }
+
+
+.book-report-card .table > tbody > tr:last-child > * {
+  border-bottom: 0;
+} */
