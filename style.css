@@ -155,7 +155,16 @@ mark{
   background-color: #f0f8f4;
 }
 
+.synopsis {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
 
+.synopsis.expanded {
+    display: block;
+}
 /* .book-report-card .table > :not(caption) > * > * {
   padding: 1rem;
   border-bottom-color: #e7edf2;
