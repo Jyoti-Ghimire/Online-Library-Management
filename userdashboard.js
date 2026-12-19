@@ -31,4 +31,4 @@ tabLinks.forEach((link) => {
   });
 });
 
-showTab("book-available");
+showTab("my-account");

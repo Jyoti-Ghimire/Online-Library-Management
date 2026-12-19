@@ -55,6 +55,6 @@ function CreateAccount(){
     }
     defaultAccounts.push({ username: userName, password: password, borrowedbook: 0 });
     localStorage.setItem("accounts", JSON.stringify(defaultAccounts));
-    window.location.href="login.html"
+    window.location.href="index.html"
     alert("Account Created Successfully");
 }
