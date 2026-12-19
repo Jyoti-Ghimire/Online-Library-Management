@@ -24,12 +24,17 @@ body::after {
 .login {
   width: min(90vw, 340px);
   margin: 10vh auto 0;
+  backdrop-filter: blur(12px);
+  background: rgba(0, 0, 0, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 12px;
   padding: 28px;
-  color: rgb(62, 52, 245);
-  background:linear-gradient(to right, #9cb3fe, #e2e2e2);;
   border: 1px solid rgb(255 255 255 / 20%);
   border-radius: 12px;
   box-shadow: 0 8px 30px rgb(0 0 0 / 35%);
+}
+legend{
+  color: white;
 }
 
 .login h1 {
@@ -54,6 +59,6 @@ body::after {
 
 
 .lbl{
-    
+    color: white;
     font-size: large;   
 }

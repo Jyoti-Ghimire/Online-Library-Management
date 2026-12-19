@@ -3,8 +3,11 @@ let defaultAccounts = [
     { username: "admin", password: "admin",borrowedbooks: 0 },
 ]
 
-let accounts = JSON.parse(localStorage.getItem("accounts")) || defaultAccounts;
+if ( !JSON.parse(localStorage.getItem("accounts"))){
+    localStorage.setItem("accounts", JSON.stringify(defaultAccounts));
+}
 
+let accounts =JSON.parse(localStorage.getItem("accounts"));
 function checkLogin(){
     const username = document.getElementById("LoginUsername").value;
     const password = document.getElementById("LoginPassword").value;
@@ -17,6 +20,7 @@ function checkLogin(){
                 return;
             }
             window.location.href = "userdashboard.html";
+            localStorage.setItem("loggedInAs", userAccount.username);
             return;
         }
         
@@ -55,6 +59,6 @@ function CreateAccount(){
     }
     defaultAccounts.push({ username: userName, password: password, borrowedbook: 0 });
     localStorage.setItem("accounts", JSON.stringify(defaultAccounts));
-    window.location.href="index.html"
+    window.location.href="login.html"
     alert("Account Created Successfully");
 }
