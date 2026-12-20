@@ -28,7 +28,7 @@ const defaultBooks=[
                                 rural surroundings into more sinister territory. The story is told in the form of a picaresque or episodic\
                                 quest; several chapters introduce a new type of monster or threat as Bilbo progresses through the landscape", Image_File:"assets/TheHobbit.jpg", Quantity:2, BorrowedBy:[],author: "J. R. R. Tolkien"},
 
-    {Title:"Concept Of Physics", Synopsis:"A deep dive into conceptual and differential physics" ,Image_File: "assets/concept-of-physics.webp", Quantity: 16, BorrowedBy:[], author: "HC Verma"},
+    {Title:"Concept Of Physics", Synopsis:"A deep dive into conceptual and differential physics, a book widely regarded as one of its kind as it has remained relevant despite not being edited for 25 years" ,Image_File: "assets/concept-of-physics.webp", Quantity: 16, BorrowedBy:[], author: "HC Verma"},
 ];
 
 if (! localStorage.getItem("Books")){

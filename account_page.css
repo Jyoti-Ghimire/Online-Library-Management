@@ -1,4 +1,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+
+:root {
+  --color-primary: rgb(62, 52, 245);
+  --color-periwinkle: #9cb3fe;
+  --color-light-gray: #e2e2e2;
+  --color-white: rgb(255, 255, 255);
+  --color-white-border: rgb(255, 255, 255 / 20%);
+  --color-black-overlay: rgb(0, 0, 0 / 35%);
+  --color-black-shadow: rgb(0, 0, 0 / 35%);
+}
+
 *{
     font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
@@ -16,7 +27,7 @@ body::after {
   content: "";
   position: fixed;
   inset: 0;
-  background: rgb(0 0 0 / 35%);
+  background: var(--color-black-overlay);
   z-index: -1;
   pointer-events: none;
 }
@@ -25,11 +36,11 @@ body::after {
   width: min(90vw, 340px);
   margin: 10vh auto 0;
   padding: 28px;
-  color: rgb(62, 52, 245);
-  background:linear-gradient(to right, #9cb3fe, #e2e2e2);;
-  border: 1px solid rgb(255 255 255 / 20%);
+  color: var(--color-primary);
+  background: linear-gradient(to right, var(--color-periwinkle), var(--color-light-gray));
+  border: 1px solid var(--color-white-border);
   border-radius: 12px;
-  box-shadow: 0 8px 30px rgb(0 0 0 / 35%);
+  box-shadow: 0 8px 30px var(--color-black-shadow);
 }
 
 .login h1 {
